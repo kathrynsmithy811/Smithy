@@ -7,29 +7,32 @@
 <title>Kathryn Administration Services | South East Queensland</title>
 <meta name="description" content="Personalised document preparation and administration support across the Sunshine Coast, Brisbane, Logan and Gold Coast.">
 <style>
-:root{--ink:#22241f;--muted:#555749;--gold:#f1ce51;--paper:#faf8ef;--line:#ded9c7;--dark:#222620}
+:root{--ink:#22241f;--muted:#555749;--gold:#f1ce51;--paper:#faf8ef;--line:#ded9c7;--hero:#e9dcc6}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}
 a{color:inherit;text-underline-offset:.2em}a:focus-visible{outline:3px solid #9f7211;outline-offset:5px}.wrap{width:min(1120px,90%);margin:auto}
 header{border-bottom:1px solid var(--line)}header .wrap,footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding-block:1.2rem}
 .brand{font-weight:800;text-decoration:none}nav{display:flex;gap:1.3rem;flex-wrap:wrap}nav a{text-decoration:none}nav a:hover{text-decoration:underline}
-.hero{background:var(--dark);color:var(--paper);padding:clamp(3rem,8vw,7rem) 0}.hero .wrap{display:grid;grid-template-columns:1.65fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:center}
-.motto{color:var(--gold);font-weight:750;letter-spacing:.1em;text-transform:uppercase;font-size:.83rem;margin:0}
+.hero{background:var(--hero);color:var(--ink);padding:clamp(3rem,8vw,7rem) 0}.hero .wrap{display:grid;grid-template-columns:1.65fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:center}
+.motto{color:#624819;font-weight:750;letter-spacing:.1em;text-transform:uppercase;font-size:.83rem;margin:0}
 h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.04;margin:.35em 0}h1{font-size:clamp(2.65rem,6vw,5.35rem);letter-spacing:-.045em}h2{font-size:clamp(2.1rem,4vw,3.5rem);letter-spacing:-.035em}h3{margin:0;line-height:1.3}p{max-width:63ch}
-.hero p:not(.motto){color:#ece8d8;font-size:1.16rem}.button{display:inline-block;padding:.75rem 1.2rem;background:var(--gold);color:var(--ink);font-weight:750;text-decoration:none;border-radius:.25rem;margin-top:.65rem}
-.areas{border:1px solid #777967;padding:1.35rem 1.6rem}.areas h2{font:700 1rem/1.4 system-ui,sans-serif;color:var(--gold)}.areas ul{padding:0;margin:0;list-style:none}.areas li{padding:.47rem 0;border-bottom:1px solid #666956}.areas li:last-child{border:0}
+.hero p:not(.motto){color:var(--muted);font-size:1.16rem}.button{display:inline-block;padding:.75rem 1.2rem;background:var(--gold);color:var(--ink);font-weight:750;text-decoration:none;border-radius:.25rem;margin-top:.65rem}
+.areas{border:1px solid #aa987a;padding:1.35rem 1.6rem}.areas h2{font:700 1rem/1.4 system-ui,sans-serif;color:#624819}.areas ul{padding:0;margin:0;list-style:none}.areas li{padding:.47rem 0;border-bottom:1px solid #bdae94}.areas li:last-child{border:0}
 section:not(.hero){padding-block:clamp(2.6rem,6vw,5rem)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.75rem}.card{padding:1.3rem;border:1px solid var(--line);background:#fffdf7;border-top:4px solid var(--gold)}.card p{color:var(--muted);margin-bottom:0}
 .about{background:#eee9d7}.about .wrap,.contact .wrap{display:grid;grid-template-columns:1fr 1.45fr;gap:1.6rem}.about p:first-child,.contact p:first-child{margin-top:.4rem}blockquote{margin:1.3rem 0 0;padding-left:1rem;border-left:4px solid #a57c0f}footer{border-top:1px solid var(--line);font-size:.9rem}
 @media(max-width:740px){.hero .wrap,.about .wrap,.contact .wrap,.cards{grid-template-columns:1fr}nav{gap:1rem}}
 .service-photo{display:block;width:100%;aspect-ratio:16/5;object-fit:cover;object-position:center 48%;border-radius:.35rem;margin-top:1.35rem}
 .about-photo{display:block;width:min(100%,205px);height:auto;border-radius:.35rem;margin-top:1.25rem}
 @media(max-width:740px){.service-photo{aspect-ratio:16/8}}
+.hero-brand{display:flex;align-items:center;gap:.85rem;margin-bottom:1.15rem}
+.eye-logo{display:block;position:relative;flex:0 0 92px;height:52px;overflow:hidden;border:1px solid var(--gold);border-radius:.4rem;background:#f3f3f3}
+.eye-logo img{display:block;position:absolute;width:166%;max-width:none;height:auto;left:-3%;top:-6%}
 </style>
 </head>
 <body>
 <header><div class="wrap"><a class="brand" href="#home">Kathryn Administration Services</a><nav aria-label="Main navigation"><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
 <main id="home">
 <section class="hero" aria-labelledby="title"><div class="wrap">
-<div><p class="motto">An Eye to Detail</p><h1 id="title">Document and administration support</h1><p>From preparing court documents to polishing a résumé or typing a manuscript, Kathryn Smith provides personalised support across South East Queensland.</p><a class="button" href="#contact">Discuss your project</a></div>
+<div><div class="hero-brand"><span class="eye-logo" aria-hidden="true"><img src="https://kathrynsecretarialservices.wordpress.com/wp-content/uploads/2023/08/kathryn-secretarial-services.png" alt="" width="1280" height="720"></span><p class="motto">An Eye to Detail</p></div><h1 id="title">Document and administration support</h1><p>From preparing court documents to polishing a résumé or typing a manuscript, Kathryn Smith provides personalised support across South East Queensland.</p><a class="button" href="#contact">Discuss your project</a></div>
 <aside class="areas"><h2>Service areas</h2><ul><li>Sunshine Coast</li><li>Brisbane</li><li>Logan</li><li>Gold Coast</li></ul></aside>
 </div></section>
 <section id="services" class="wrap"><h2>How Kathryn can help</h2>
